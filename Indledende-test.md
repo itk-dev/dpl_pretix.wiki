@@ -22,6 +22,10 @@ Når dpl_pretix er installeret, kan man på [/admin/config/dpl_pretix](https://d
 
 På <https://dpl-cms.srvitkhulk.itkdev.dk/admin/modules/update> kan man tjekke for nye opdateringer af dpl_pretix (tryk på “Check manually” for at hente nye opdateringer).
 
+## Fejlrapportering
+
+Eventuelle fejl og mangler i dpl_cms rapportes på <https://github.com/rimi-itk/dpl_pretix/issues>.
+
 # pretix
 
 Vores pretix-testinstallation findes på <https://pretix.dpl-cms.srvitkhulk.itkdev.dk/> og man kan logge ind med brugernavnet dpl-cms@localhost (adgangskode udleveres ved personlig henvendelse til en ansvarlig programmør eller projektleder hos ITK Development).
