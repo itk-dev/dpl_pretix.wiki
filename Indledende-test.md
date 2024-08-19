@@ -1,4 +1,4 @@
-For at luge de værste børnesygdomme ud af <https://github.com/rimi-itk/dpl_pretix>, lægger vi for med en test på vores egen server så vi har fuld adgang til at nulstille og kontrolle testomgivelserne. Vi har også vores egen [pretix](https://pretix.eu/)-installation på samme server og har således også fuld kontrol over pretix.
+For at luge de værste børnesygdomme ud af <https://github.com/rimi-itk/dpl_pretix>, lægger vi for med en test på vores egen server så vi har fuld adgang til at nulstille og kontrolle testomgivelserne. Vi har også vores egen [pretix](https://pretix.eu/)-installation på samme server og har således også fuld kontrol over pretix og kan rydde op efter testen.
 
 # DPL-CMS
 
