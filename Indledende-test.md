@@ -14,7 +14,7 @@ På <https://dpl-cms.srvitkhulk.itkdev.dk/> kan man logge ind som følgende brug
 
 Brugernavnet afspejler den rolle som brugeren har.
 
-Modulet der opretter og vedligeholder events i pretix, “pretix for DPL CMS” (dpl_cms), findes på <https://www.drupal.org/project/dpl_pretix/> og kan installeres i DPL-CMS.
+Modulet der opretter og vedligeholder events i pretix, “pretix for DPL CMS” (dpl_cms), findes på <https://www.drupal.org/project/dpl_pretix/> og kan installeres i DPL-CMS. Vælg en [“alpha”-release](https://www.drupal.org/project/dpl_pretix/releases) og _ikke_ “10.x”.
 
 # pretix
 
